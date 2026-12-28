@@ -1,6 +1,17 @@
-<p align="center"><img src="icon.png" width="128" alt="BatCave icon"></p>
+<a href="https://github.com/MehrzadArianMehr/Comic_Downloader/releases/latest"><img src="docs/readme/hero.png" width="100%" alt="BatCave. Paste a link. Pick chapters. Read."></a>
 
-# BatCave
+<p align="center">
+  <a href="https://github.com/MehrzadArianMehr/Comic_Downloader/releases/latest">Download ›</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="#download">How to start ›</a>
+  <br>
+  <sub>macOS · Windows 10 and 11 · Linux</sub>
+</p>
+
+<p align="center">
+  <img src="docs/readme/stat-1.png" width="49%" alt="">
+  <img src="docs/readme/stat-2.png" width="49%" alt="">
+</p>
+
+<br>
 
 Desktop comic downloader for batcave.biz. Paste a comic link, pick chapters and get CBZ and PDF files.
 
